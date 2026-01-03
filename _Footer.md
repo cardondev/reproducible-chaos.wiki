@@ -1,3 +1,5 @@
+---
+
 © 2026 CardonDev 
-MIT License
+MIT Licensed
 Restricted commit access.
