@@ -1,1 +1,8 @@
-Welcome to the reproducible-chaos wiki!
+# DotFiles
+
+Start here:
+
+→ [[Getting Started]]
+
+
+
